@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover your next great read at Dot Bookstore. Browse fiction, personal growth, and children's books.">
+  <title>Dot Bookstore | Find Your Next Read</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Dot Bookstore home"><span class="logo-mark">D.</span> Dot Bookstore</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#books">Books</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#notify">Notify me</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE ESCAPE ON EVERY PAGE</p>
+        <h1>Find your next<br><em>great read.</em></h1>
+        <p class="hero-text">Stories to get lost in, ideas to grow with, and books worth keeping. Your next favorite is waiting.</p>
+        <a class="button button-dark" href="#books">Explore the collection <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of a stack of colorful books">
+        <div class="sun"></div>
+        <div class="book book-one"><span>THE ART OF<br>SLOW LIVING</span></div>
+        <div class="book book-two"><span>WILD<br>FLOWERS</span></div>
+        <div class="book book-three"><span>THE<br>STORYTELLER</span></div>
+        <div class="plant">✦</div>
+      </div>
+    </section>
+
+    <section class="section books-section" id="books">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR CURIOUS MINDS</p><h2>Popular picks</h2></div>
+        <p>Browse a few reader favorites.<br>Use the search to find a title.</p>
+      </div>
+      <label class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="bookSearch" type="search" placeholder="Search by book title or category..." aria-label="Search books">
+      </label>
+      <div class="book-grid" id="bookGrid">
+        <article class="book-card" data-search="the midnight library fiction matt haig">
+          <div class="cover cover-lilac"><span class="cover-small">MATT HAIG</span><strong>THE<br>MIDNIGHT<br>LIBRARY</strong><span class="cover-bottom">BETWEEN LIFE AND DEATH THERE IS A LIBRARY</span></div>
+          <p class="book-category">FICTION</p><h3>The Midnight Library</h3><p class="book-author">Matt Haig</p><p class="price">EGP 320</p>
+        </article>
+        <article class="book-card" data-search="atomic habits personal growth james clear">
+          <div class="cover cover-green"><span class="cover-small">JAMES CLEAR</span><strong>ATOMIC<br>HABITS</strong><span class="cover-bottom">TINY CHANGES, REMARKABLE RESULTS</span></div>
+          <p class="book-category">PERSONAL GROWTH</p><h3>Atomic Habits</h3><p class="book-author">James Clear</p><p class="price">EGP 390</p>
+        </article>
+        <article class="book-card" data-search="the alchemist fiction paulo coelho">
+          <div class="cover cover-orange"><span class="cover-small">PAULO COELHO</span><strong>THE<br>ALCHEMIST</strong><span class="cover-bottom">A FABLE ABOUT FOLLOWING YOUR DREAM</span></div>
+          <p class="book-category">FICTION</p><h3>The Alchemist</h3><p class="book-author">Paulo Coelho</p><p class="price">EGP 280</p>
+        </article>
+        <article class="book-card" data-search="wonder children's book r j palacio">
+          <div class="cover cover-blue"><span class="cover-small">R. J. PALACIO</span><strong>WONDER</strong><span class="cover-bottom">CHOOSE KIND</span></div>
+          <p class="book-category">CHILDREN</p><h3>Wonder</h3><p class="book-author">R. J. Palacio</p><p class="price">EGP 260</p>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No books found. Try another title or category.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-dot">D.</div>
+      <div><p class="eyebrow">MORE THAN JUST BOOKS</p><h2>Every book opens<br>a new little world.</h2>
+      <p>Dot Bookstore is a welcoming place for readers of every age. Explore handpicked stories, discover new ideas, and find a book that feels just right for you.</p></div>
+    </section>
+
+    <section class="notify-section" id="notify">
+      <div><p class="eyebrow">DON'T MISS YOUR NEXT READ</p><h2>Waiting for a book<br>to come back?</h2><p>Tell us which title you're looking for and we'll show a confirmation.</p></div>
+      <form id="notifyForm" class="notify-form">
+        <label for="bookTitle">Book title</label>
+        <input id="bookTitle" name="bookTitle" type="text" placeholder="Enter the book title" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <button class="button button-light" type="submit">Notify me <span aria-hidden="true">→</span></button>
+        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="logo footer-logo" href="#home"><span class="logo-mark">D.</span> Dot Bookstore</a><p>Good books. New perspectives. © 2027 Dot Bookstore.</p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
